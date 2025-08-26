@@ -1,4 +1,4 @@
-02:29
+02:36
 
 git init
 git config user.name "Your Name"
@@ -52,6 +52,7 @@ git reset '2e443542fcae11305da915f23bf8ca9d2faccf6e'
 rm -rf .git
 git log --graph --oneline --all
 
+-----------------------------------------------------
 Class Exercise:
 git init
 touch 1.txt
@@ -102,21 +103,22 @@ git remote add origin https://github.com/Sergey-Temkin/Lesson06.git
 git branch -M main
 git push -u origin main
 git push --all origin             # Push all brunches at once
+----------------------------------------------------------------
 
+Merge:
+git checkout main    
+git merge --no-ff purple -m "Merge branch 'purple' into main"
+git status  
+git add 1.txt
+git commit 
 
+git merge --no-ff green -m "Merge branch 'green' into main"
+git status
+git add 1.txt
+git commit
 
-
-
-
-
-
-
-
-
-
-
-
-
+git push origin main
+-----------------------------------------------------
 
 
 
