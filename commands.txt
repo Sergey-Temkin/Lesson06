@@ -1,0 +1,124 @@
+02:29
+
+git init
+git config user.name "Your Name"
+git config user.email "your_email@example.com"
+
+git status
+touch 1.txt
+git add 1.txt
+git rm --cached 1.txt
+git status
+git commit -m "initial commit"
+git log
+git status
+
+# Push:
+git remote add origin https://github.com/Sergey-Temkin/Lesson06.git
+git branch -M main
+git push -u origin main
+git add 1.txt 2.txt
+git commit -m "second commit"
+git push -f origin main
+
+# Pull:
+git pull https://github.com/Sergey-Temkin/Lesson06  main
+
+# Git log:
+Space → Scroll down one page
+Enter → Scroll down one line
+b → Scroll one page up
+/text → Search forward for “text”
+n → Jump to next search result
+q → Quit and go back to the terminal
+
+# Branch:
+git checkout -b new-branch
+git checkout main
+git checkout new-branch
+git add 4.txt
+git commit -m "feature 5"
+git push -f origin new-branch
+git checkout main
+git checkout -b init-branch
+git checkout new-branch
+git checkout -b clone-branch
+git branch
+git checkout main
+git log
+git revert 3b4f5f4f47fa9309b4549536698e9d0ce36b0529
+git branch -D <branch_name>
+git reset '2e443542fcae11305da915f23bf8ca9d2faccf6e'
+rm -rf .git
+git log --graph --oneline --all
+
+Class Exercise:
+git init
+touch 1.txt
+git status
+git add .
+git commit -m "first commit"
+git log
+git log --graph --oneline --all
+echo 1 > 1.txt
+git add .
+git commit -m "second commit"
+git log
+git checkout -b purple
+ls -la
+echo 11 > 1.txt
+git add .
+git commit -m "third commit"
+echo 111 > 1.txt
+git add .
+git commit -m "fourth commit"
+git checkout main
+git log --graph --oneline --all
+echo 111222 > 1.txt
+git add .
+git commit -m "fifth commit"
+git log --graph --oneline --all
+echo 11fghjg1222 > 1.txt
+git add .
+git commit -m "sixth commit"
+git log --graph --oneline --all
+git checkout -b green
+echo 11fkjbkj > 1.txt
+git add .
+git commit -m "seventh commit"
+echo 11fkj1111111 > 1.txt
+git add .
+git commit -m "eighth commit"
+git checkout main
+echo 11fkj1111ljhkljl111 > 1.txt
+git add .
+git commit -m "ninth commit"
+git log --graph --oneline --all
+git log --graph --all
+-----------------------------------------------------
+
+Create repository in github
+git remote add origin https://github.com/Sergey-Temkin/Lesson06.git
+git branch -M main
+git push -u origin main
+git push --all origin             # Push all brunches at once
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
